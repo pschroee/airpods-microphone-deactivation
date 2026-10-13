@@ -18,7 +18,20 @@ ein anderes Gerät genutzt wird.
 - **macOS:** Keine native Einstellung. macOS schaltet beim Verbinden immer auf das
   AirPods-Mikrofon um. Deshalb dieser Dienst.
 
-## Was der Dienst macht
+## iPhone-Lösung (ohne Dienst)
+
+Ab iOS 26 lässt sich der Eingang unabhängig vom Ausgabegerät wählen:
+
+1. **Einstellungen → Töne & Haptik → Eingang**
+2. **iPhone-Mikrofon** auswählen
+
+Danach bleibt der Ton auf den AirPods, gesprochen wird über das iPhone-Mikrofon – auch bei
+Anrufen. Getestet und funktioniert; die AirPods müssen nicht mehr ins Case gelegt werden.
+
+Falls es doch einmal nicht greift: Während des Anrufs Kontrollzentrum öffnen →
+Anrufsteuerung → **Eingang** → iPhone-Mikrofon.
+
+## Mac-Lösung: Was der Dienst macht
 
 `airpods-mic-guard` überwacht über CoreAudio das Standard-Eingabegerät. Sobald ein
 Bluetooth-Gerät mit „AirPods“ im Namen zum Eingang wird, schaltet es zurück auf
